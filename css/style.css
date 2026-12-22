@@ -2065,61 +2065,6 @@ a.project-card:focus-visible {
   }
 }
 
-/* ==== ANALISIS: LAYOUT VERTIKAL ==== */
-
-#analisis .analysis-grid {
-  display: flex !important;
-  flex-direction: column !important;
-  gap: 16px;
-  margin-top: 24px;
-  align-items: stretch;
-}
-
-#analisis .analysis-card {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  min-width: 0;
-  padding: 20px 24px;
-  border-radius: 10px;
-}
-
-#analisis .analysis-card h3 {
-  margin: 0 0 4px;
-  font-size: 1.1rem;
-  line-height: 1.4;
-}
-
-#analisis .analysis-card > p {
-  margin: 0 0 14px;
-  font-size: .9rem;
-  line-height: 1.55;
-}
-
-/* Daftar: ukuran font seragam di semua kartu */
-#analisis .analysis-card ol,
-#analisis .analysis-card ul {
-  margin: 0;
-  padding-left: 1.3rem;
-}
-
-#analisis .analysis-card li,
-#analisis .analysis-card li > strong,
-#analisis .analysis-card li > span {
-  font-size: .95rem;
-  line-height: 1.6;
-}
-
-#analisis .analysis-card li {
-  min-width: 0;
-  margin-bottom: 8px;
-  overflow-wrap: anywhere;
-}
-
-#analisis .analysis-card li:last-child {
-  margin-bottom: 0;
-}
-
 /* Kartu 3: kebutuhan fungsional, 3 kolom, label di atas deskripsi */
 #analisis .analysis-card:nth-child(3) ol {
   display: grid;
