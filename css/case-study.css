@@ -5,7 +5,10 @@
    jadi file ini harus dimuat SETELAH style.css.
    ========================================================= */
 
-.prose { max-width: 760px; }
+.prose {
+  max-width: none;
+  width: 100%;
+}
 
 .section-alt {
   background: var(--white);
