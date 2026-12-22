@@ -1122,3 +1122,15 @@ a.project-card:focus-visible {
 .analysis-card li {
     line-height: 1.7;
 }
+
+.fill-in ol {
+    padding-left: 25px;
+    margin-left: 0;
+}
+
+.fill-in {
+    display: block;
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
