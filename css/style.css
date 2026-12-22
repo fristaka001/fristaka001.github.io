@@ -1,4 +1,4 @@
-
+```css
 /* =========================================================
    1. VARIABLES & GLOBAL STYLES
    ========================================================= */
@@ -15,8 +15,6 @@
   --muted: #6b7384;
   --border: #e3e0d8;
   --radius: 18px;
-
-  /* Perkiraan tinggi header desktop */
   --header-height: 76px;
 }
 
@@ -62,9 +60,7 @@ section {
   padding: 5rem 0;
 }
 
-h1,
-h2,
-h3 {
+h1, h2, h3 {
   color: var(--navy);
   line-height: 1.25;
 }
@@ -105,7 +101,6 @@ h2 {
 
 /* =========================================================
    2. HEADER & NAVIGATION
-   Header tetap di atas saat halaman di-scroll
    ========================================================= */
 
 .site-header {
@@ -119,10 +114,6 @@ h2 {
   box-shadow: 0 3px 12px rgba(31, 47, 74, 0.15);
 }
 
-/*
-  Placeholder menyediakan ruang untuk header fixed.
-  JS perlu memasukkan header ke dalam #header-placeholder.
-*/
 #header-placeholder {
   height: var(--header-height);
 }
@@ -202,7 +193,6 @@ h2 {
 
 /* =========================================================
    3. HERO
-   Digunakan pada homepage dan halaman System Analyst
    ========================================================= */
 
 .hero {
@@ -237,8 +227,6 @@ h2 {
   gap: 0.8rem;
   margin-top: 1.8rem;
 }
-
-/* Hero card homepage */
 
 .hero-card {
   background: var(--white);
@@ -275,8 +263,6 @@ h2 {
   font-weight: 700;
   margin-bottom: 0.15rem;
 }
-
-/* Focus card System Analyst */
 
 .focus-card {
   background: var(--white);
@@ -452,7 +438,6 @@ h2 {
 
 /* =========================================================
    7. TAGS
-   Dipakai pada kartu proyek homepage dan System Analyst
    ========================================================= */
 
 .tags {
@@ -493,31 +478,12 @@ h2 {
   margin-bottom: 1rem;
 }
 
-.timeline {
-  list-style: none;
-}
-
-.timeline li {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--sage);
-  border-radius: 12px;
-  padding: 1rem 1.2rem;
-  margin-bottom: 1rem;
-  font-size: 0.93rem;
-  color: var(--muted);
-}
-
-.timeline strong {
-  display: block;
-  color: var(--navy);
-  margin-bottom: 0.2rem;
-}
-
+.timeline,
 .fact-list {
   list-style: none;
 }
 
+.timeline li,
 .fact-list li {
   background: var(--white);
   border: 1px solid var(--border);
@@ -529,9 +495,11 @@ h2 {
   color: var(--muted);
 }
 
+.timeline strong,
 .fact-list strong {
   display: block;
   color: var(--navy);
+  margin-bottom: 0.2rem;
 }
 
 /* =========================================================
@@ -815,7 +783,157 @@ a.project-card:focus-visible {
 }
 
 /* =========================================================
-   15. RESPONSIVE: TABLETS
+   15. ANALISIS
+   Kotak latar belakang, rumusan masalah, tujuan,
+   dan kebutuhan fungsional memiliki lebar seragam.
+   ========================================================= */
+
+#analisis .analysis-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+  align-items: stretch;
+}
+
+#analisis .analysis-card {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 24px;
+  border-radius: 10px;
+}
+
+#analisis .analysis-card h3 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+#analisis .analysis-card > p {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+#analisis .analysis-card ol,
+#analisis .analysis-card ul {
+  margin: 0;
+  padding-left: 25px;
+}
+
+#analisis .analysis-card li,
+#analisis .analysis-card li > strong,
+#analisis .analysis-card li > span {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+#analisis .analysis-card li {
+  min-width: 0;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+#analisis .analysis-card li:last-child {
+  margin-bottom: 0;
+}
+
+/* Kebutuhan fungsional: daftar 3 kolom */
+#analisis .analysis-card:nth-child(3) ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 28px;
+  row-gap: 14px;
+}
+
+#analisis .analysis-card:nth-child(3) li {
+  margin-bottom: 0;
+}
+
+#analisis .analysis-card:nth-child(3) li > strong,
+#analisis .analysis-card:nth-child(3) li > span {
+  display: block;
+}
+
+/* =========================================================
+   16. BUSINESS PROCESS GRID
+   ========================================================= */
+
+.business-process-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 32px;
+}
+
+.business-process-grid .figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.business-process-grid .figure-media {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.business-process-grid .figure-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.business-process-grid figcaption {
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* =========================================================
+   17. SYSTEM DESIGN GRID
+   ========================================================= */
+
+.system-design-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.system-design-grid .figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.system-design-grid .figure-media {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.system-design-grid .figure-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.system-design-grid figcaption {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.system-design-grid .menu-structure {
+  grid-column: 1 / -1;
+  width: 55%;
+  justify-self: center;
+}
+
+/* =========================================================
+   18. RESPONSIVE: TABLETS
    ========================================================= */
 
 @media (max-width: 900px) {
@@ -831,7 +949,32 @@ a.project-card:focus-visible {
 }
 
 /* =========================================================
-   16. RESPONSIVE: PHONES
+   19. RESPONSIVE: TABLET KECIL & HP
+   ========================================================= */
+
+@media (max-width: 700px) {
+  #analisis .analysis-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #analisis .analysis-card:nth-child(3) ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .business-process-grid,
+  .system-design-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .system-design-grid .menu-structure {
+    grid-column: auto;
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   20. RESPONSIVE: PHONES
    ========================================================= */
 
 @media (max-width: 650px) {
@@ -866,7 +1009,8 @@ a.project-card:focus-visible {
 
   .cards,
   .skill-grid,
-  .projects {
+  .projects,
+  .project-grid {
     grid-template-columns: 1fr;
   }
 
@@ -879,18 +1023,22 @@ a.project-card:focus-visible {
     padding: 2rem 1.2rem;
   }
 
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
-
   .cert-card {
     flex-direction: column;
     align-items: flex-start;
   }
+
+  #analisis .analysis-card {
+    padding: 14px 16px;
+  }
+
+  #analisis .analysis-card:nth-child(3) ol {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* =========================================================
-   17. RESPONSIVE: EXTRA SMALL PHONES
+   21. RESPONSIVE: EXTRA SMALL PHONES
    ========================================================= */
 
 @media (max-width: 380px) {
@@ -909,7 +1057,7 @@ a.project-card:focus-visible {
 }
 
 /* =========================================================
-   18. ACCESSIBILITY
+   22. ACCESSIBILITY
    ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -930,207 +1078,16 @@ a.project-card:focus-visible {
   }
 }
 
-/* ==== ANALISIS: LAYOUT VERTIKAL ==== */
-
-#analisis .analysis-grid {
-  display: flex !important;
-  flex-direction: column !important;
-  gap: 16px;
-  margin-top: 24px;
-  align-items: stretch;
-}
-
-#analisis .analysis-card {
+/* Utility */
+.fill-in {
   display: block;
+  width: 100%;
+  max-width: none;
   box-sizing: border-box;
-  width: 100%;
-  min-width: 0;
-  padding: 20px 24px;
-  border-radius: 10px;
-}
-
-#analisis .analysis-card h3 {
-  margin: 0 0 4px;
-  font-size: 1.1rem;
-  line-height: 1.4;
-}
-
-#analisis .analysis-card > p {
-  margin: 0 0 14px;
-  font-size: .9rem;
-  line-height: 1.55;
-}
-
-/* Daftar: ukuran font seragam di semua kartu */
-#analisis .analysis-card ol,
-#analisis .analysis-card ul {
-  margin: 0;
-  padding-left: 1.3rem;
-}
-
-#analisis .analysis-card li,
-#analisis .analysis-card li > strong,
-#analisis .analysis-card li > span {
-  font-size: .95rem;
-  line-height: 1.6;
-}
-
-#analisis .analysis-card li {
-  min-width: 0;
-  margin-bottom: 8px;
-  overflow-wrap: anywhere;
-}
-
-#analisis .analysis-card li:last-child {
-  margin-bottom: 0;
-}
-
-/* Kartu 3: kebutuhan fungsional, 3 kolom, label di atas deskripsi */
-#analisis .analysis-card:nth-child(3) ol {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: 28px;
-  row-gap: 14px;
-}
-
-#analisis .analysis-card:nth-child(3) li {
-  margin-bottom: 0;
-}
-
-#analisis .analysis-card:nth-child(3) li > strong,
-#analisis .analysis-card:nth-child(3) li > span {
-  display: block;
-}
-
-/* Tablet */
-@media (max-width: 700px) {
-  #analisis .analysis-card:nth-child(3) ol {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-/* HP */
-@media (max-width: 520px) {
-  #analisis .analysis-card {
-    padding: 14px 16px;
-  }
-
-  #analisis .analysis-card:nth-child(3) ol {
-    grid-template-columns: 1fr;
-  }
-}
-
-
-/* ==== BUSINESS PROCESS GRID ==== */
-.business-process-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  margin-top: 32px;
-}
-
-.business-process-grid .figure {
-  margin: 0;
-  min-width: 0;
-}
-
-.business-process-grid .figure-media {
-  width: 100%;
-  overflow: hidden;
-  border-radius: 12px;
-}
-
-.business-process-grid .figure-media img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.business-process-grid figcaption {
-  margin-top: 12px;
-  text-align: center;
-}
-
-/* Tampilan mobile */
-@media (max-width: 700px) {
-  .business-process-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-}
-
-
-/* ==== SYSTEM DESIGN GRID ==== */
-.system-design-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px;
-  margin-top: 32px;
-}
-
-.system-design-grid .figure {
-  margin: 0;
-  min-width: 0;
-}
-
-.system-design-grid .figure-media {
-  width: 100%;
-  overflow: hidden;
-  border-radius: 12px;
-}
-
-.system-design-grid .figure-media img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.system-design-grid figcaption {
-  margin-top: 12px;
-  text-align: center;
-}
-
-/* Struktur menu di tengah */
-.system-design-grid .menu-structure {
-  grid-column: 1 / -1;
-  width: 55%;
-  justify-self: center;
-}
-
-/* Tampilan mobile */
-@media (max-width: 700px) {
-  .system-design-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .system-design-grid .menu-structure {
-    grid-column: auto;
-    width: 100%;
-  }
-}
-.analysis-card {
-    padding: 24px;
-}
-
-.analysis-card h3 {
-    margin-bottom: 12px;
-}
-
-.analysis-card li {
-    line-height: 1.7;
 }
 
 .fill-in ol {
-    padding-left: 25px;
-    margin-left: 0;
+  padding-left: 25px;
+  margin-left: 0;
 }
-
-.fill-in {
-    display: block;
-    width: 100%;
-    max-width: none;
-    box-sizing: border-box;
-}
+```
