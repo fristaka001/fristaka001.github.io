@@ -153,20 +153,6 @@ h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
    3. KOTAK "ISI DI SINI" (placeholder teks)
    ========================================================= */
 
-.fill-in {
-  display: block;
-  width: 100%;
-  max-width: none;
-  box-sizing: border-box;
-  border: 1.5px dashed var(--sage);
-  background: var(--sage-light);
-  border-radius: 14px;
-  padding: 1rem 1.2rem;
-  margin-bottom: 1rem;
-  color: var(--navy-soft);
-  font-size: 0.93rem;
-}
-
 .fill-tag {
   display: inline-block;
   font-size: 0.7rem;
