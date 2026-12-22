@@ -1129,10 +1129,17 @@ a.project-card:focus-visible {
 }
 
 .fill-in {
-    display: block;
-    width: 100%;
-    max-width: none;
-    box-sizing: border-box;
+  display: block;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  border: 1.5px dashed var(--sage);
+  background: var(--sage-light);
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--navy-soft);
+  font-size: 0.93rem;
 }
 /* =========================================================
    1. VARIABLES & GLOBAL STYLES
