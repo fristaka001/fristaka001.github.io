@@ -24,7 +24,9 @@ h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
    (selector memakai .hero supaya menang atas ".hero p" di style.css)
    ========================================================= */
 
-.hero { padding: 5rem 0 3.5rem; }
+.hero {
+  padding: 4rem 0 3rem;
+}
 
 .hero h1 {
   font-size: clamp(2rem, 4.6vw, 3.1rem);
