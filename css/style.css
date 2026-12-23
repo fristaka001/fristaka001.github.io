@@ -1,7 +1,7 @@
+
 /* =========================================================
    1. VARIABLES & GLOBAL STYLES
    ========================================================= */
-
 :root {
   --navy: #1f2f4a;
   --navy-soft: #3a4b68;
@@ -14,8 +14,6 @@
   --muted: #6b7384;
   --border: #e3e0d8;
   --radius: 18px;
-
-  /* Perkiraan tinggi header desktop */
   --header-height: 76px;
 }
 
@@ -50,6 +48,10 @@ a:focus-visible,
 button:focus-visible {
   outline: 3px solid var(--sage-dark);
   outline-offset: 3px;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 .container {
@@ -104,9 +106,7 @@ h2 {
 
 /* =========================================================
    2. HEADER & NAVIGATION
-   Header tetap di atas saat halaman di-scroll
    ========================================================= */
-
 .site-header {
   position: fixed;
   top: 0;
@@ -118,10 +118,6 @@ h2 {
   box-shadow: 0 3px 12px rgba(31, 47, 74, 0.15);
 }
 
-/*
-  Placeholder menyediakan ruang untuk header fixed.
-  JS perlu memasukkan header ke dalam #header-placeholder.
-*/
 #header-placeholder {
   height: var(--header-height);
 }
@@ -200,10 +196,9 @@ h2 {
 }
 
 /* =========================================================
-   3. HERO
-   Digunakan pada homepage dan halaman System Analyst
+   3. HERO GLOBAL
+   Homepage dan halaman System Analyst
    ========================================================= */
-
 .hero {
   padding: 2.5rem 0 4.5rem;
 }
@@ -238,7 +233,6 @@ h2 {
 }
 
 /* Hero card homepage */
-
 .hero-card {
   background: var(--white);
   border: 1px solid var(--border);
@@ -276,7 +270,6 @@ h2 {
 }
 
 /* Focus card System Analyst */
-
 .focus-card {
   background: var(--white);
   border: 1px solid var(--border);
@@ -319,7 +312,6 @@ h2 {
 /* =========================================================
    4. BUTTONS
    ========================================================= */
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -359,7 +351,6 @@ h2 {
 /* =========================================================
    5. PORTFOLIO CATEGORY CARDS
    ========================================================= */
-
 .cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -412,7 +403,6 @@ h2 {
 /* =========================================================
    6. HOMEPAGE FEATURED PROJECTS
    ========================================================= */
-
 .featured {
   background: var(--white);
   border-block: 1px solid var(--border);
@@ -451,9 +441,7 @@ h2 {
 
 /* =========================================================
    7. TAGS
-   Dipakai pada kartu proyek homepage dan System Analyst
    ========================================================= */
-
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -479,7 +467,6 @@ h2 {
 /* =========================================================
    8. ABOUT & TIMELINE
    ========================================================= */
-
 .about-grid {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
@@ -536,7 +523,6 @@ h2 {
 /* =========================================================
    9. SKILLS
    ========================================================= */
-
 .skills {
   background: var(--navy);
 }
@@ -585,7 +571,6 @@ h2 {
 /* =========================================================
    10. SYSTEM ANALYST PROJECT CARDS
    ========================================================= */
-
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -717,7 +702,6 @@ a.project-card:focus-visible {
 /* =========================================================
    11. CERTIFICATION
    ========================================================= */
-
 .certification {
   background: var(--white);
   border-block: 1px solid var(--border);
@@ -765,9 +749,8 @@ a.project-card:focus-visible {
 }
 
 /* =========================================================
-   12. CONTACT
+   12. CONTACT GLOBAL
    ========================================================= */
-
 .contact-box {
   background: var(--sage-light);
   border-radius: var(--radius);
@@ -795,7 +778,6 @@ a.project-card:focus-visible {
 /* =========================================================
    13. FOOTER
    ========================================================= */
-
 .site-footer {
   padding: 2rem 0;
   text-align: center;
@@ -806,7 +788,6 @@ a.project-card:focus-visible {
 /* =========================================================
    14. CONTENT VISIBILITY
    ========================================================= */
-
 .js .reveal,
 .js .reveal.is-visible {
   opacity: 1;
@@ -816,7 +797,6 @@ a.project-card:focus-visible {
 /* =========================================================
    15. RESPONSIVE: TABLETS
    ========================================================= */
-
 @media (max-width: 900px) {
   .hero-inner,
   .about-grid {
@@ -832,7 +812,6 @@ a.project-card:focus-visible {
 /* =========================================================
    16. RESPONSIVE: PHONES
    ========================================================= */
-
 @media (max-width: 650px) {
   :root {
     --header-height: 112px;
@@ -891,7 +870,6 @@ a.project-card:focus-visible {
 /* =========================================================
    17. RESPONSIVE: EXTRA SMALL PHONES
    ========================================================= */
-
 @media (max-width: 380px) {
   .container {
     width: calc(100% - 1.5rem);
@@ -910,7 +888,6 @@ a.project-card:focus-visible {
 /* =========================================================
    18. ACCESSIBILITY
    ========================================================= */
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -927,1272 +904,4 @@ a.project-card:focus-visible {
     opacity: 1;
     transform: none;
   }
-}
-
-/* ==== ANALISIS: LAYOUT VERTIKAL ==== */
-
-#analisis .analysis-grid {
-  display: flex !important;
-  flex-direction: column !important;
-  gap: 16px;
-  margin-top: 24px;
-  align-items: stretch;
-   width: 100%;
-}
-
-#analisis .analysis-card {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  min-width: 0;
-  padding: 20px 24px;
-  border-radius: 10px;
-}
-
-#analisis .analysis-card h3 {
-  margin: 0 0 4px;
-  font-size: 1.1rem;
-  line-height: 1.4;
-}
-
-#analisis .analysis-card > p {
-  margin: 0 0 14px;
-  font-size: .9rem;
-  line-height: 1.55;
-}
-
-/* Daftar: ukuran font seragam di semua kartu */
-#analisis .analysis-card ol,
-#analisis .analysis-card ul {
-  margin: 0;
-  padding-left: 1.3rem;
-}
-
-#analisis .analysis-card li,
-#analisis .analysis-card li > strong,
-#analisis .analysis-card li > span {
-  font-size: .95rem;
-  line-height: 1.6;
-}
-
-#analisis .analysis-card li {
-  min-width: 0;
-  margin-bottom: 8px;
-  overflow-wrap: anywhere;
-}
-
-#analisis .analysis-card li:last-child {
-  margin-bottom: 0;
-}
-
-/* Kartu 3: kebutuhan fungsional, 3 kolom, label di atas deskripsi */
-#analisis .analysis-card:nth-child(3) ol {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: 28px;
-  row-gap: 14px;
-}
-
-#analisis .analysis-card:nth-child(3) li {
-  margin-bottom: 0;
-}
-
-#analisis .analysis-card:nth-child(3) li > strong,
-#analisis .analysis-card:nth-child(3) li > span {
-  display: block;
-}
-
-/* Tablet */
-@media (max-width: 700px) {
-  #analisis .analysis-card:nth-child(3) ol {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-/* HP */
-@media (max-width: 520px) {
-  #analisis .analysis-card {
-    padding: 14px 16px;
-  }
-
-  #analisis .analysis-card:nth-child(3) ol {
-    grid-template-columns: 1fr;
-  }
-}
-
-
-/* ==== BUSINESS PROCESS GRID ==== */
-.business-process-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  margin-top: 32px;
-}
-
-.business-process-grid .figure {
-  margin: 0;
-  min-width: 0;
-}
-
-.business-process-grid .figure-media {
-  width: 100%;
-  overflow: hidden;
-  border-radius: 12px;
-}
-
-.business-process-grid .figure-media img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.business-process-grid figcaption {
-  margin-top: 12px;
-  text-align: center;
-}
-
-/* Tampilan mobile */
-@media (max-width: 700px) {
-  .business-process-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-}
-
-
-/* ==== SYSTEM DESIGN GRID ==== */
-.system-design-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px;
-  margin-top: 32px;
-}
-
-.system-design-grid .figure {
-  margin: 0;
-  min-width: 0;
-}
-
-.system-design-grid .figure-media {
-  width: 100%;
-  overflow: hidden;
-  border-radius: 12px;
-}
-
-.system-design-grid .figure-media img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.system-design-grid figcaption {
-  margin-top: 12px;
-  text-align: center;
-}
-
-/* Struktur menu di tengah */
-.system-design-grid .menu-structure {
-  grid-column: 1 / -1;
-  width: 55%;
-  justify-self: center;
-}
-
-/* Tampilan mobile */
-@media (max-width: 700px) {
-  .system-design-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .system-design-grid .menu-structure {
-    grid-column: auto;
-    width: 100%;
-  }
-}
-.analysis-card {
-    padding: 24px;
-}
-
-.analysis-card h3 {
-    margin-bottom: 12px;
-}
-
-.analysis-card li {
-    line-height: 1.7;
-}
-
-.fill-in ol {
-    padding-left: 25px;
-    margin-left: 0;
-}
-
-/* =========================================================
-   1. VARIABLES & GLOBAL STYLES
-   ========================================================= */
-
-:root {
-  --navy: #1f2f4a;
-  --navy-soft: #3a4b68;
-  --sage: #8fa58e;
-  --sage-dark: #5f7a62;
-  --sage-light: #e6ede4;
-  --offwhite: #f7f5f0;
-  --white: #ffffff;
-  --text: #2b3445;
-  --muted: #6b7384;
-  --border: #e3e0d8;
-  --radius: 18px;
-
-  /* Perkiraan tinggi header desktop */
-  --header-height: 76px;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-height) + 20px);
-}
-
-body {
-  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
-  background: var(--offwhite);
-  color: var(--text);
-  line-height: 1.7;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-button {
-  font: inherit;
-}
-
-a:focus-visible,
-button:focus-visible {
-  outline: 3px solid var(--sage-dark);
-  outline-offset: 3px;
-}
-
-.container {
-  width: min(1080px, calc(100% - 2.5rem));
-  margin-inline: auto;
-}
-
-section {
-  padding: 5rem 0;
-}
-
-h1,
-h2,
-h3 {
-  color: var(--navy);
-  line-height: 1.25;
-}
-
-h2 {
-  font-size: clamp(1.6rem, 3vw, 2.1rem);
-  margin-bottom: 0.8rem;
-}
-
-.section-label {
-  font-size: 0.8rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--sage-dark);
-  font-weight: 700;
-  margin-bottom: 0.6rem;
-}
-
-.section-intro {
-  color: var(--muted);
-  max-width: 600px;
-  margin-bottom: 2.5rem;
-}
-
-.skip-link {
-  position: fixed;
-  top: 0;
-  left: -9999px;
-  z-index: 2000;
-  background: var(--navy);
-  color: var(--white);
-  padding: 0.7rem 1rem;
-}
-
-.skip-link:focus {
-  left: 1rem;
-}
-
-/* =========================================================
-   2. HEADER & NAVIGATION
-   Header tetap di atas saat halaman di-scroll
-   ========================================================= */
-
-.site-header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 1000;
-  background: var(--navy);
-  border-bottom: 1px solid var(--navy-soft);
-  box-shadow: 0 3px 12px rgba(31, 47, 74, 0.15);
-}
-
-/*
-  Placeholder menyediakan ruang untuk header fixed.
-  JS perlu memasukkan header ke dalam #header-placeholder.
-*/
-#header-placeholder {
-  height: var(--header-height);
-}
-
-.nav {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.2rem;
-  padding: 1rem 0;
-}
-
-.logo {
-  flex-shrink: 0;
-  font-weight: 800;
-  font-size: 1.2rem;
-  color: var(--white);
-}
-
-.logo span {
-  color: var(--sage);
-}
-
-.nav-right {
-  display: flex;
-  align-items: center;
-  gap: 1.4rem;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 1.4rem;
-  list-style: none;
-  font-size: 0.93rem;
-}
-
-.nav-links a {
-  display: inline-block;
-  color: var(--white);
-  border-bottom: 2px solid transparent;
-  padding: 0.3rem 0;
-  transition: border-color 0.2s, color 0.2s;
-}
-
-.nav-links a:hover {
-  color: var(--sage);
-  border-color: var(--sage);
-}
-
-.language-switch {
-  display: flex;
-  align-items: center;
-  gap: 0.2rem;
-  padding: 0.25rem;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: 999px;
-  background: var(--navy-soft);
-  flex-shrink: 0;
-}
-
-.lang-btn {
-  border: 0;
-  background: transparent;
-  color: #e1e5ed;
-  border-radius: 999px;
-  padding: 0.35rem 0.6rem;
-  cursor: pointer;
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
-.lang-btn[aria-pressed="true"] {
-  background: var(--sage);
-  color: var(--navy);
-}
-
-/* =========================================================
-   3. HERO
-   Digunakan pada homepage dan halaman System Analyst
-   ========================================================= */
-
-.hero {
-  padding: 2.5rem 0 4.5rem;
-}
-
-.hero-inner {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 3rem;
-  align-items: center;
-}
-
-.hero h1 {
-  font-size: clamp(2.1rem, 5vw, 3.4rem);
-  margin-bottom: 1.2rem;
-}
-
-.hero h1 span {
-  color: var(--sage-dark);
-}
-
-.hero p {
-  color: var(--muted);
-  max-width: 570px;
-  margin-bottom: 1rem;
-}
-
-.hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.8rem;
-  margin-top: 1.8rem;
-}
-
-/* Hero card homepage */
-
-.hero-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.8rem;
-  box-shadow: 0 10px 30px rgba(31, 47, 74, 0.04);
-}
-
-.hero-card h2 {
-  font-size: 1.1rem;
-  margin-bottom: 1rem;
-}
-
-.hero-card ul {
-  list-style: none;
-}
-
-.hero-card li {
-  padding: 0.8rem 0;
-  border-top: 1px solid var(--border);
-  color: var(--muted);
-  font-size: 0.92rem;
-}
-
-.hero-card li:first-child {
-  border-top: 0;
-  padding-top: 0;
-}
-
-.hero-card strong {
-  display: block;
-  color: var(--navy);
-  font-weight: 700;
-  margin-bottom: 0.15rem;
-}
-
-/* Focus card System Analyst */
-
-.focus-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.8rem;
-}
-
-.focus-card h2 {
-  font-size: 1rem;
-  margin-bottom: 1rem;
-}
-
-.focus-card ul {
-  list-style: none;
-}
-
-.focus-card li {
-  position: relative;
-  padding: 0.65rem 0 0.65rem 1.4rem;
-  border-top: 1px solid var(--border);
-  font-size: 0.93rem;
-  color: var(--muted);
-}
-
-.focus-card li:first-child {
-  border-top: none;
-}
-
-.focus-card li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 1.15rem;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--sage);
-}
-
-/* =========================================================
-   4. BUTTONS
-   ========================================================= */
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.75rem 1.5rem;
-  border-radius: 999px;
-  font-size: 0.93rem;
-  font-weight: 700;
-  border: 1.5px solid transparent;
-  cursor: pointer;
-  transition: transform 0.2s, background 0.2s, color 0.2s;
-}
-
-.btn:hover {
-  transform: translateY(-2px);
-}
-
-.btn-primary {
-  background: var(--navy);
-  color: var(--white);
-}
-
-.btn-primary:hover {
-  background: var(--navy-soft);
-}
-
-.btn-outline {
-  border-color: var(--navy);
-  color: var(--navy);
-}
-
-.btn-outline:hover {
-  background: var(--navy);
-  color: var(--white);
-}
-
-/* =========================================================
-   5. PORTFOLIO CATEGORY CARDS
-   ========================================================= */
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.3rem;
-}
-
-.card {
-  display: block;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.7rem;
-  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 14px 30px rgba(31, 47, 74, 0.09);
-  border-color: var(--sage);
-}
-
-.card-number {
-  display: inline-block;
-  color: var(--sage-dark);
-  background: var(--sage-light);
-  font-size: 0.8rem;
-  font-weight: 800;
-  padding: 0.2rem 0.7rem;
-  border-radius: 999px;
-  margin-bottom: 1rem;
-}
-
-.card h3 {
-  font-size: 1.1rem;
-  margin-bottom: 0.6rem;
-}
-
-.card p {
-  color: var(--muted);
-  font-size: 0.92rem;
-  margin-bottom: 1rem;
-}
-
-.card-link {
-  color: var(--sage-dark);
-  font-size: 0.9rem;
-  font-weight: 700;
-}
-
-/* =========================================================
-   6. HOMEPAGE FEATURED PROJECTS
-   ========================================================= */
-
-.featured {
-  background: var(--white);
-  border-block: 1px solid var(--border);
-}
-
-.projects {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
-}
-
-.project {
-  background: var(--offwhite);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 2rem;
-}
-
-.project h3 {
-  font-size: 1.5rem;
-  margin-bottom: 0.3rem;
-}
-
-.project .subtitle {
-  color: var(--sage-dark);
-  font-weight: 700;
-  font-size: 0.9rem;
-  margin-bottom: 1rem;
-}
-
-.project p {
-  color: var(--muted);
-  font-size: 0.94rem;
-  margin-bottom: 1rem;
-}
-
-/* =========================================================
-   7. TAGS
-   Dipakai pada kartu proyek homepage dan System Analyst
-   ========================================================= */
-
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  list-style: none;
-}
-
-.tags li {
-  font-size: 0.78rem;
-  padding: 0.25rem 0.75rem;
-  border-radius: 999px;
-  background: var(--sage-light);
-  color: var(--navy-soft);
-}
-
-.project .note {
-  font-size: 0.85rem;
-  margin-top: 1.2rem;
-  margin-bottom: 0;
-  font-style: italic;
-}
-
-/* =========================================================
-   8. ABOUT & TIMELINE
-   ========================================================= */
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 3rem;
-}
-
-.about-grid p,
-.about-text p {
-  color: var(--muted);
-  margin-bottom: 1rem;
-}
-
-.timeline {
-  list-style: none;
-}
-
-.timeline li {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--sage);
-  border-radius: 12px;
-  padding: 1rem 1.2rem;
-  margin-bottom: 1rem;
-  font-size: 0.93rem;
-  color: var(--muted);
-}
-
-.timeline strong {
-  display: block;
-  color: var(--navy);
-  margin-bottom: 0.2rem;
-}
-
-.fact-list {
-  list-style: none;
-}
-
-.fact-list li {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--sage);
-  border-radius: 12px;
-  padding: 1rem 1.2rem;
-  margin-bottom: 1rem;
-  font-size: 0.93rem;
-  color: var(--muted);
-}
-
-.fact-list strong {
-  display: block;
-  color: var(--navy);
-}
-
-/* =========================================================
-   9. SKILLS
-   ========================================================= */
-
-.skills {
-  background: var(--navy);
-}
-
-.skills .section-label {
-  color: var(--sage);
-}
-
-.skills h2 {
-  color: var(--white);
-}
-
-.skills .section-intro {
-  color: #c3cad8;
-}
-
-.skill-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.2rem;
-}
-
-.skill-box {
-  border: 1px solid rgba(255, 255, 255, 0.17);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-  transition: border-color 0.25s, transform 0.25s;
-}
-
-.skill-box:hover {
-  border-color: var(--sage);
-  transform: translateY(-3px);
-}
-
-.skill-box h3 {
-  color: var(--white);
-  font-size: 1.05rem;
-  margin-bottom: 0.5rem;
-}
-
-.skill-box p {
-  color: #c3cad8;
-  font-size: 0.9rem;
-}
-
-/* =========================================================
-   10. SYSTEM ANALYST PROJECT CARDS
-   ========================================================= */
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 1.6rem;
-}
-
-.project-card {
-  display: flex;
-  flex-direction: column;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
-}
-
-a.project-card {
-  color: inherit;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.project-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 14px 30px rgba(31, 47, 74, 0.09);
-  border-color: var(--sage);
-}
-
-a.project-card:focus-visible {
-  outline: 3px solid var(--sage-dark);
-  outline-offset: 4px;
-}
-
-.project-media {
-  position: relative;
-  aspect-ratio: 16 / 10;
-  background: var(--sage-light);
-  border-bottom: 1px solid var(--border);
-}
-
-.project-placeholder {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.3rem;
-  text-align: center;
-  padding: 1rem;
-  color: var(--sage-dark);
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-
-.project-placeholder code {
-  font-size: 0.75rem;
-  font-weight: 400;
-  color: var(--muted);
-  word-break: break-all;
-}
-
-.project-media img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.project-body {
-  padding: 1.6rem;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
-
-.project-badge {
-  align-self: flex-start;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  padding: 0.2rem 0.75rem;
-  border-radius: 999px;
-  margin-bottom: 0.8rem;
-  background: var(--sage-light);
-  color: var(--sage-dark);
-}
-
-.project-badge.is-final {
-  background: var(--navy);
-  color: var(--white);
-}
-
-.project-body h3 {
-  font-size: 1.3rem;
-  margin-bottom: 0.6rem;
-}
-
-.project-body p {
-  color: var(--muted);
-  font-size: 0.93rem;
-  margin-bottom: 1rem;
-}
-
-.project-body .tags {
-  margin-top: auto;
-}
-
-.project-body .tags li {
-  font-size: 0.78rem;
-  padding: 0.22rem 0.75rem;
-  border-radius: 999px;
-  background: var(--offwhite);
-  border: 1px solid var(--border);
-  color: var(--navy-soft);
-}
-
-.project-note {
-  margin-top: 1rem;
-  padding-top: 0.9rem;
-  border-top: 1px dashed var(--border);
-  font-size: 0.83rem;
-  font-style: italic;
-  color: var(--muted);
-}
-
-/* =========================================================
-   11. CERTIFICATION
-   ========================================================= */
-
-.certification {
-  background: var(--white);
-  border-block: 1px solid var(--border);
-}
-
-.cert-card {
-  display: flex;
-  gap: 1.5rem;
-  align-items: center;
-  background: var(--offwhite);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 2rem;
-  max-width: 760px;
-}
-
-.cert-icon {
-  flex-shrink: 0;
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  background: var(--sage-light);
-  color: var(--sage-dark);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.8rem;
-}
-
-.cert-card h3 {
-  font-size: 1.25rem;
-  margin-bottom: 0.2rem;
-}
-
-.cert-issuer {
-  color: var(--sage-dark);
-  font-weight: 600;
-  font-size: 0.95rem;
-  margin-bottom: 0.5rem;
-}
-
-.cert-card p {
-  color: var(--muted);
-  font-size: 0.93rem;
-}
-
-/* =========================================================
-   12. CONTACT
-   ========================================================= */
-
-.contact-box {
-  background: var(--sage-light);
-  border-radius: var(--radius);
-  padding: 3rem 2rem;
-  text-align: center;
-}
-
-.contact-box p {
-  color: var(--muted);
-  max-width: 500px;
-  margin: 0 auto 1.8rem;
-}
-
-.contact-box p.section-label {
-  margin-bottom: 0.6rem;
-}
-
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.8rem;
-  justify-content: center;
-}
-
-/* =========================================================
-   13. FOOTER
-   ========================================================= */
-
-.site-footer {
-  padding: 2rem 0;
-  text-align: center;
-  font-size: 0.88rem;
-  color: var(--muted);
-}
-
-/* =========================================================
-   14. CONTENT VISIBILITY
-   ========================================================= */
-
-.js .reveal,
-.js .reveal.is-visible {
-  opacity: 1;
-  transform: none;
-}
-
-/* =========================================================
-   15. RESPONSIVE: TABLETS
-   ========================================================= */
-
-@media (max-width: 900px) {
-  .hero-inner,
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .cards,
-  .skill-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-/* =========================================================
-   16. RESPONSIVE: PHONES
-   ========================================================= */
-
-@media (max-width: 650px) {
-  :root {
-    --header-height: 112px;
-  }
-
-  section {
-    padding: 1.5rem 0;
-  }
-
-  .hero {
-    padding: 3.5rem 0;
-  }
-
-  .nav {
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    padding: 0.55rem 0;
-  }
-
-  .nav-right {
-    width: 100%;
-    justify-content: space-between;
-    gap: 0.6rem;
-  }
-
-  .nav-links {
-    gap: 0.9rem;
-    font-size: 0.85rem;
-  }
-
-  .cards,
-  .skill-grid,
-  .projects {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-card,
-  .project {
-    padding: 1.4rem;
-  }
-
-  .contact-box {
-    padding: 2rem 1.2rem;
-  }
-
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .cert-card {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
-
-/* =========================================================
-   17. RESPONSIVE: EXTRA SMALL PHONES
-   ========================================================= */
-
-@media (max-width: 380px) {
-  .container {
-    width: calc(100% - 1.5rem);
-  }
-
-  .nav-links {
-    gap: 0.6rem;
-    font-size: 0.8rem;
-  }
-
-  .lang-btn {
-    padding: 0.3rem 0.45rem;
-  }
-}
-
-/* =========================================================
-   18. ACCESSIBILITY
-   ========================================================= */
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    transition: none !important;
-  }
-
-  .js .reveal,
-  .js .reveal.is-visible {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-/* Kartu 3: kebutuhan fungsional, 3 kolom, label di atas deskripsi */
-#analisis .analysis-card:nth-child(3) ol {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: 28px;
-  row-gap: 14px;
-}
-
-#analisis .analysis-card:nth-child(3) li {
-  margin-bottom: 0;
-}
-
-#analisis .analysis-card:nth-child(3) li > strong,
-#analisis .analysis-card:nth-child(3) li > span {
-  display: block;
-}
-
-/* Tablet */
-@media (max-width: 700px) {
-  #analisis .analysis-card:nth-child(3) ol {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-/* HP */
-@media (max-width: 520px) {
-  #analisis .analysis-card {
-    padding: 14px 16px;
-  }
-
-  #analisis .analysis-card:nth-child(3) ol {
-    grid-template-columns: 1fr;
-  }
-}
-
-
-/* ==== BUSINESS PROCESS GRID ==== */
-.business-process-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  margin-top: 32px;
-}
-
-.business-process-grid .figure {
-  margin: 0;
-  min-width: 0;
-}
-
-.business-process-grid .figure-media {
-  width: 100%;
-  overflow: hidden;
-  border-radius: 12px;
-}
-
-.business-process-grid .figure-media img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.business-process-grid figcaption {
-  margin-top: 12px;
-  text-align: center;
-}
-
-/* Tampilan mobile */
-@media (max-width: 700px) {
-  .business-process-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-}
-
-
-/* ==== SYSTEM DESIGN GRID ==== */
-.system-design-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px;
-  margin-top: 32px;
-}
-
-.system-design-grid .figure {
-  margin: 0;
-  min-width: 0;
-}
-
-.system-design-grid .figure-media {
-  width: 100%;
-  overflow: hidden;
-  border-radius: 12px;
-}
-
-.system-design-grid .figure-media img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.system-design-grid figcaption {
-  margin-top: 12px;
-  text-align: center;
-}
-
-/* Struktur menu di tengah */
-.system-design-grid .menu-structure {
-  grid-column: 1 / -1;
-  width: 55%;
-  justify-self: center;
-}
-
-/* Tampilan mobile */
-@media (max-width: 700px) {
-  .system-design-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .system-design-grid .menu-structure {
-    grid-column: auto;
-    width: 100%;
-  }
-}
-.analysis-card {
-    padding: 24px;
-}
-
-.analysis-card h3 {
-    margin-bottom: 12px;
-}
-
-.analysis-card li {
-    line-height: 1.7;
 }
